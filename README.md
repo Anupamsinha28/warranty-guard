@@ -36,8 +36,6 @@ warranty-guard/
 ├── requirements.txt              # Project dependencies
 ├── data/
 │   └── raw/ai4i2020.csv          # UCI AI4I 2020 predictive maintenance telemetry dataset
-├── docs/
-│   └── interview_qa.md           # Technical interview Q&A & math walkthrough
 ├── models/
 │   ├── warranty_catboost.cbm     # Serialized CatBoost model artifact
 │   └── metadata.json             # Tuned cutoff, PR curve, cost sweeps & benchmarks
